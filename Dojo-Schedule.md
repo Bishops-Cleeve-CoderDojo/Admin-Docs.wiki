@@ -1,3 +1,4 @@
+| -----|---------|
 | 1245 | Mentors arrives & set up ready for session |
 | 1300 | Ninja's arrive |
 | 1315 | Introduction |
