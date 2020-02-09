@@ -2,7 +2,7 @@
 |---|---|---|
 | 1/3 | AB | Winter Wonderland Showcase, choosing new theme |
 | 15/3 | AB  |   |
-| 29/3 |  |   |
+| 29/3 |  |  |
 | 12/4 | AB  |   |
 | 26/4 | AB  |   |
 | 10/5 | AB  |   |
@@ -19,6 +19,6 @@
 | 11/10 |   |   |
 | 25/10 |   |   |
 | 8/11 |   |   |
-| 22/11 |   |   |
+| 22/11 |   | Autumn Showcase, prizes & new theme |
 | 6/12 |   |   |
 | 20/12 |   |   |
